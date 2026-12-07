@@ -55,6 +55,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -78,6 +79,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -98,6 +100,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -118,6 +121,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -138,6 +142,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -158,6 +163,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -178,6 +184,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -231,6 +238,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -244,6 +258,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -289,7 +310,8 @@
           ]
         }
       ],
-      "plmn": "001"
+      "plmn": "001",
+      "secondLanguageCode": "es"
     },
     "202": {
       "alertSystem": "GR-Alert",
@@ -838,6 +860,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -861,6 +884,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -883,6 +907,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -904,6 +929,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -925,6 +951,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -947,6 +974,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -964,6 +992,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -994,6 +1029,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -1018,6 +1054,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -1040,6 +1077,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -1909,6 +1947,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -1942,18 +1981,21 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4384
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -1975,6 +2017,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -3206,6 +3249,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -3270,6 +3314,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4385,
               "mandatory": false,
               "to": 4385,
@@ -3333,6 +3378,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4391,
               "mandatory": false,
               "to": 4391,
@@ -3375,6 +3421,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -3396,6 +3443,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -3417,6 +3465,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -3433,6 +3482,34 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396,
+              "vibrationPattern": [
+                0,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500
+              ]
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397,
               "vibrationPattern": [
@@ -3469,6 +3546,34 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398,
+              "vibrationPattern": [
+                0,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500
+              ]
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399,
               "vibrationPattern": [
@@ -3838,6 +3943,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -3862,6 +3968,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -3884,6 +3991,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4391
@@ -3911,12 +4019,14 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -3938,6 +4048,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -4156,6 +4267,7 @@
           "ranges": [
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4370,
               "mandatory": true,
               "overrideDnd": true,
@@ -4179,6 +4291,7 @@
           "ranges": [
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4371,
               "mandatory": true,
               "to": 4371
@@ -4200,6 +4313,7 @@
           "ranges": [
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4375,
               "mandatory": false,
               "overrideDnd": true,
@@ -4223,6 +4337,7 @@
           "ranges": [
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4380,
               "mandatory": false,
               "overrideDnd": true,
@@ -4246,6 +4361,7 @@
           "ranges": [
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4381,
               "mandatory": false,
               "overrideDnd": true,
@@ -5457,6 +5573,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -5480,6 +5597,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4384
@@ -6056,6 +6174,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -6120,6 +6239,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4385,
               "mandatory": false,
               "to": 4385,
@@ -6183,6 +6303,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4391,
               "mandatory": false,
               "to": 4391,
@@ -6225,6 +6346,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -6246,6 +6368,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -6267,6 +6390,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -6298,6 +6422,34 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396,
+              "vibrationPattern": [
+                0,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500
+              ]
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397,
               "vibrationPattern": [
@@ -6334,6 +6486,34 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398,
+              "vibrationPattern": [
+                0,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                1000,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500,
+                500
+              ]
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399,
               "vibrationPattern": [
@@ -6579,6 +6759,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -6603,6 +6784,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": true,
               "overrideDnd": true,
@@ -6625,6 +6807,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": true,
               "to": 4388
@@ -6646,6 +6829,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -6667,6 +6851,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -6689,6 +6874,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -6706,6 +6892,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": true,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": true,
               "to": 4397
             }
@@ -7498,6 +7691,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -7522,6 +7716,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4391
@@ -7542,6 +7737,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -7562,6 +7758,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4395
@@ -8423,6 +8620,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -8446,6 +8644,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -8467,6 +8666,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -8487,6 +8687,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -8507,6 +8708,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -8528,6 +8730,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -8544,6 +8747,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -8572,6 +8782,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -8593,6 +8804,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -8614,6 +8826,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -8635,6 +8848,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -8656,6 +8870,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -8677,6 +8892,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -8698,6 +8914,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -8753,6 +8970,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -8767,6 +8991,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -8795,6 +9026,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310012": {
@@ -8817,6 +9049,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -8838,6 +9071,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -8859,6 +9093,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -8880,6 +9115,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -8901,6 +9137,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -8922,6 +9159,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -8943,6 +9181,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -8998,6 +9237,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -9012,6 +9258,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -9040,6 +9293,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310012",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310120": {
@@ -9062,6 +9316,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -9083,6 +9338,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -9104,6 +9360,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -9125,6 +9382,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -9146,6 +9404,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -9167,6 +9426,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -9188,6 +9448,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -9228,6 +9489,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -9242,6 +9510,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -9270,6 +9545,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310120",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310150": {
@@ -9292,6 +9568,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -9313,6 +9590,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -9334,6 +9612,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -9355,6 +9634,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -9376,6 +9656,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -9397,6 +9678,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -9418,6 +9700,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -9473,6 +9756,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -9487,6 +9777,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -9515,6 +9812,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310150",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "31016": {
@@ -9537,6 +9835,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -9558,6 +9857,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -9579,6 +9879,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -9600,6 +9901,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -9621,6 +9923,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -9642,6 +9945,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -9663,6 +9967,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -9718,6 +10023,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -9732,6 +10044,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -9760,6 +10079,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "31016",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310160": {
@@ -9782,6 +10102,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -9803,6 +10124,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -9824,6 +10146,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -9845,6 +10168,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -9866,6 +10190,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -9887,6 +10212,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -9908,6 +10234,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -9963,6 +10290,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -9977,6 +10311,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -10027,6 +10368,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -10048,6 +10390,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -10069,6 +10412,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -10090,6 +10434,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -10111,6 +10456,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -10132,6 +10478,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -10153,6 +10500,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -10208,6 +10556,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -10222,6 +10577,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -10250,6 +10612,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310170",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310200": {
@@ -10272,6 +10635,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -10293,6 +10657,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -10314,6 +10679,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -10335,6 +10701,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -10356,6 +10723,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -10377,6 +10745,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -10398,6 +10767,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -10453,6 +10823,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -10467,6 +10844,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -10517,6 +10901,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -10538,6 +10923,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -10559,6 +10945,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -10580,6 +10967,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -10601,6 +10989,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -10622,6 +11011,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -10643,6 +11033,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -10698,6 +11089,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -10712,6 +11110,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -10762,6 +11167,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -10783,6 +11189,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -10804,6 +11211,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -10825,6 +11233,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -10846,6 +11255,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -10867,6 +11277,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -10888,6 +11299,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -10943,6 +11355,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -10957,6 +11376,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -11007,6 +11433,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -11028,6 +11455,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -11049,6 +11477,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -11070,6 +11499,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -11091,6 +11521,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -11112,6 +11543,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -11133,6 +11565,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -11188,6 +11621,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -11202,6 +11642,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -11252,6 +11699,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -11273,6 +11721,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -11294,6 +11743,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -11315,6 +11765,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -11336,6 +11787,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -11357,6 +11809,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -11378,6 +11831,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -11433,6 +11887,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -11447,6 +11908,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -11497,6 +11965,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -11518,6 +11987,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -11539,6 +12009,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -11560,6 +12031,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -11581,6 +12053,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -11602,6 +12075,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -11623,6 +12097,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -11678,6 +12153,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -11692,6 +12174,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -11742,6 +12231,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -11763,6 +12253,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -11784,6 +12275,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -11805,6 +12297,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -11826,6 +12319,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -11847,6 +12341,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -11868,6 +12363,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -11923,6 +12419,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -11937,6 +12440,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -11987,6 +12497,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -12008,6 +12519,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -12029,6 +12541,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -12050,6 +12563,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -12071,6 +12585,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -12092,6 +12607,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -12113,6 +12629,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -12168,6 +12685,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -12182,6 +12706,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -12232,6 +12763,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -12253,6 +12785,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -12274,6 +12807,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -12295,6 +12829,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -12316,6 +12851,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -12337,6 +12873,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -12358,6 +12895,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -12413,6 +12951,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -12427,6 +12972,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -12477,6 +13029,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -12498,6 +13051,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -12519,6 +13073,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -12540,6 +13095,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -12561,6 +13117,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -12582,6 +13139,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -12603,6 +13161,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -12658,6 +13217,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -12672,6 +13238,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -12700,6 +13273,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310280",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "31030": {
@@ -12722,6 +13296,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -12743,6 +13318,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -12764,6 +13340,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -12785,6 +13362,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -12806,6 +13384,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -12827,6 +13406,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -12848,6 +13428,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -12903,6 +13484,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -12917,6 +13505,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -12945,6 +13540,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "31030",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310300": {
@@ -12967,6 +13563,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -12988,6 +13585,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -13009,6 +13607,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -13030,6 +13629,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -13051,6 +13651,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -13072,6 +13673,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -13093,6 +13695,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -13148,6 +13751,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -13162,6 +13772,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -13212,6 +13829,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -13233,6 +13851,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -13254,6 +13873,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -13275,6 +13895,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -13296,6 +13917,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -13317,6 +13939,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -13338,6 +13961,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -13393,6 +14017,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -13407,6 +14038,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -13457,6 +14095,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -13478,6 +14117,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -13499,6 +14139,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -13520,6 +14161,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -13541,6 +14183,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -13562,6 +14205,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -13583,6 +14227,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -13638,6 +14283,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -13652,6 +14304,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -13680,6 +14339,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310380",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310410": {
@@ -13702,6 +14362,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -13723,6 +14384,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -13744,6 +14406,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -13765,6 +14428,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -13786,6 +14450,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -13807,6 +14472,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -13828,6 +14494,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -13883,6 +14550,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -13897,6 +14571,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -13925,6 +14606,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310410",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310490": {
@@ -13947,6 +14629,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -13968,6 +14651,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -13989,6 +14673,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -14010,6 +14695,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -14031,6 +14717,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -14052,6 +14739,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -14073,6 +14761,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -14128,6 +14817,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -14142,6 +14838,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -14192,6 +14895,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -14213,6 +14917,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -14234,6 +14939,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -14255,6 +14961,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -14276,6 +14983,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -14297,6 +15005,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -14318,6 +15027,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -14373,6 +15083,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -14387,6 +15104,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -14437,6 +15161,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -14458,6 +15183,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -14479,6 +15205,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -14500,6 +15227,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -14521,6 +15249,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -14542,6 +15271,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -14563,6 +15293,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -14618,6 +15349,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -14632,6 +15370,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -14660,6 +15405,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310560",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310590": {
@@ -14682,6 +15428,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -14703,6 +15450,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -14724,6 +15472,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -14745,6 +15494,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -14766,6 +15516,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -14787,6 +15538,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -14808,6 +15560,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -14863,6 +15616,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -14877,6 +15637,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -14905,6 +15672,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310590",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310660": {
@@ -14927,6 +15695,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -14948,6 +15717,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -14969,6 +15739,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -14990,6 +15761,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -15011,6 +15783,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -15032,6 +15805,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -15053,6 +15827,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -15108,6 +15883,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -15122,6 +15904,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -15172,6 +15961,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -15193,6 +15983,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -15214,6 +16005,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -15235,6 +16027,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -15256,6 +16049,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -15277,6 +16071,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -15298,6 +16093,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -15353,6 +16149,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -15367,6 +16170,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -15395,6 +16205,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310680",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "31070": {
@@ -15417,6 +16228,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -15438,6 +16250,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -15459,6 +16272,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -15480,6 +16294,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -15501,6 +16316,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -15522,6 +16338,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -15543,6 +16360,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -15598,6 +16416,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -15612,6 +16437,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -15640,6 +16472,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "31070",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310800": {
@@ -15662,6 +16495,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -15683,6 +16517,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -15704,6 +16539,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -15725,6 +16561,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -15746,6 +16583,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -15767,6 +16605,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -15788,6 +16627,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -15843,6 +16683,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -15857,6 +16704,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -15907,6 +16761,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -15928,6 +16783,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -15949,6 +16805,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -15970,6 +16827,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -15991,6 +16849,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -16012,6 +16871,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -16033,6 +16893,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -16088,6 +16949,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -16102,6 +16970,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -16130,6 +17005,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "31090",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "310950": {
@@ -16152,6 +17028,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -16173,6 +17050,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -16194,6 +17072,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -16215,6 +17094,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -16236,6 +17116,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -16257,6 +17138,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -16278,6 +17160,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -16333,6 +17216,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -16347,6 +17237,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -16375,6 +17272,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "310950",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "311": {
@@ -16397,6 +17295,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -16418,6 +17317,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -16439,6 +17339,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -16460,6 +17361,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -16481,6 +17383,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -16502,6 +17405,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -16523,6 +17427,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -16578,6 +17483,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -16592,6 +17504,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -16620,6 +17539,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "311",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "311180": {
@@ -16642,6 +17562,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -16663,6 +17584,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -16684,6 +17606,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -16705,6 +17628,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -16726,6 +17650,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -16747,6 +17672,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -16768,6 +17694,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -16823,6 +17750,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -16837,6 +17771,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -16865,6 +17806,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "311180",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "311220": {
@@ -16887,6 +17829,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -16908,6 +17851,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -16929,6 +17873,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -16950,6 +17895,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -16971,6 +17917,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -16992,6 +17939,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -17013,6 +17961,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -17068,6 +18017,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -17082,6 +18038,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -17110,6 +18073,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "311220",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "311480": {
@@ -17132,6 +18096,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -17153,6 +18118,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -17174,6 +18140,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -17195,6 +18162,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -17216,6 +18184,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -17237,6 +18206,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -17258,6 +18228,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -17313,6 +18284,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -17327,6 +18305,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -17355,6 +18340,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "311480",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "311580": {
@@ -17377,6 +18363,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -17398,6 +18385,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -17419,6 +18407,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -17440,6 +18429,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -17461,6 +18451,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -17482,6 +18473,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -17503,6 +18495,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -17558,6 +18551,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -17572,6 +18572,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -17600,6 +18607,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "311580",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "311660": {
@@ -17622,6 +18630,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -17643,6 +18652,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -17664,6 +18674,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -17685,6 +18696,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -17706,6 +18718,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -17727,6 +18740,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -17748,6 +18762,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -17803,6 +18818,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -17817,6 +18839,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -17867,6 +18896,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -17888,6 +18918,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -17909,6 +18940,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -17930,6 +18962,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -17951,6 +18984,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -17972,6 +19006,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -17993,6 +19028,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -18048,6 +19084,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -18062,6 +19105,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -18112,6 +19162,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -18133,6 +19184,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -18154,6 +19206,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -18175,6 +19228,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -18196,6 +19250,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -18217,6 +19272,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -18238,6 +19294,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -18293,6 +19350,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -18307,6 +19371,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -18335,6 +19406,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "312",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "312250": {
@@ -18357,6 +19429,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -18378,6 +19451,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -18399,6 +19473,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -18420,6 +19495,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -18441,6 +19517,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -18462,6 +19539,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -18483,6 +19561,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -18538,6 +19617,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -18552,6 +19638,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -18602,6 +19695,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -18623,6 +19717,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -18644,6 +19739,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -18665,6 +19761,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -18686,6 +19783,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -18707,6 +19805,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -18728,6 +19827,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -18768,6 +19868,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -18782,6 +19889,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -18810,6 +19924,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "312530",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "312670": {
@@ -18832,6 +19947,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -18853,6 +19969,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -18874,6 +19991,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -18895,6 +20013,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -18916,6 +20035,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -18937,6 +20057,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -18958,6 +20079,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -19013,6 +20135,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -19027,6 +20156,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -19055,6 +20191,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "312670",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313": {
@@ -19077,6 +20214,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -19098,6 +20236,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -19119,6 +20258,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -19140,6 +20280,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -19161,6 +20302,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -19182,6 +20324,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -19203,6 +20346,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -19258,6 +20402,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -19272,6 +20423,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -19300,6 +20458,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313100": {
@@ -19322,6 +20481,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -19343,6 +20503,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -19364,6 +20525,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -19385,6 +20547,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -19406,6 +20569,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -19427,6 +20591,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -19448,6 +20613,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -19503,6 +20669,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -19517,6 +20690,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -19545,6 +20725,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313100",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313110": {
@@ -19567,6 +20748,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -19588,6 +20770,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -19609,6 +20792,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -19630,6 +20814,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -19651,6 +20836,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -19672,6 +20858,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -19693,6 +20880,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -19748,6 +20936,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -19762,6 +20957,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -19790,6 +20992,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313110",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313120": {
@@ -19812,6 +21015,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -19833,6 +21037,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -19854,6 +21059,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -19875,6 +21081,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -19896,6 +21103,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -19917,6 +21125,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -19938,6 +21147,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -19993,6 +21203,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -20007,6 +21224,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -20035,6 +21259,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313120",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313130": {
@@ -20057,6 +21282,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -20078,6 +21304,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -20099,6 +21326,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -20120,6 +21348,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -20141,6 +21370,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -20162,6 +21392,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -20183,6 +21414,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -20238,6 +21470,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -20252,6 +21491,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -20280,6 +21526,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313130",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313140": {
@@ -20302,6 +21549,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -20323,6 +21571,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -20344,6 +21593,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -20365,6 +21615,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -20386,6 +21637,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -20407,6 +21659,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -20428,6 +21681,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -20483,6 +21737,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -20497,6 +21758,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -20525,6 +21793,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313140",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313340": {
@@ -20547,6 +21816,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -20568,6 +21838,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -20589,6 +21860,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -20610,6 +21882,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -20631,6 +21904,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -20652,6 +21926,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -20673,6 +21948,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -20728,6 +22004,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -20742,6 +22025,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -20770,6 +22060,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313340",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "313790": {
@@ -20792,6 +22083,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -20813,6 +22105,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -20834,6 +22127,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -20855,6 +22149,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -20876,6 +22171,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -20897,6 +22193,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -20918,6 +22215,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -20973,6 +22271,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -20987,6 +22292,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -21015,6 +22327,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "313790",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "314": {
@@ -21037,6 +22350,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -21058,6 +22372,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -21079,6 +22394,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -21100,6 +22416,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -21121,6 +22438,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -21142,6 +22460,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -21163,6 +22482,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -21218,6 +22538,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -21232,6 +22559,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -21260,6 +22594,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "314",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "315": {
@@ -21282,6 +22617,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -21303,6 +22639,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -21324,6 +22661,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -21345,6 +22683,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -21366,6 +22705,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -21387,6 +22727,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -21408,6 +22749,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -21463,6 +22805,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -21477,6 +22826,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -21505,6 +22861,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "315",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "316": {
@@ -21527,6 +22884,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -21548,6 +22906,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -21569,6 +22928,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -21590,6 +22950,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -21611,6 +22972,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -21632,6 +22994,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -21653,6 +23016,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -21708,6 +23072,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -21722,6 +23093,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -21750,6 +23128,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "316",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "330": {
@@ -21772,6 +23151,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -21793,6 +23173,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -21814,6 +23195,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -21835,6 +23217,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -21856,6 +23239,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -21877,6 +23261,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -21898,6 +23283,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -21953,6 +23339,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -21967,6 +23360,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -21995,6 +23395,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "330",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "330110": {
@@ -22017,6 +23418,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "to": 4383
@@ -22038,6 +23440,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "to": 4385
@@ -22059,6 +23462,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4386,
               "mandatory": false,
               "to": 4391
@@ -22080,6 +23484,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -22101,6 +23506,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -22122,6 +23528,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "to": 4394
@@ -22143,6 +23550,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4395,
               "mandatory": false,
               "to": 4395
@@ -22198,6 +23606,13 @@
               "apply": true,
               "from": 4396,
               "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
+              "mandatory": false,
               "to": 4397
             }
           ]
@@ -22212,6 +23627,13 @@
             {
               "apply": true,
               "from": 4398,
+              "mandatory": false,
+              "to": 4398
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4399,
               "mandatory": false,
               "to": 4399
             }
@@ -22240,6 +23662,7 @@
       "defaultAttentionProfile": "standard",
       "defaultVibrationProfile": "wea",
       "plmn": "330110",
+      "secondLanguageCode": "es",
       "vibrationSourceRef": "47-cfr-10-530"
     },
     "332": {
@@ -23006,6 +24429,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -23029,6 +24453,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -23050,6 +24475,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -23070,6 +24496,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -23090,6 +24517,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -23111,6 +24539,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -23127,6 +24556,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -24418,6 +25854,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": false,
               "to": 4383
@@ -26987,6 +28424,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -27008,6 +28446,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -27051,6 +28490,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4385,
               "mandatory": false,
               "to": 4385
@@ -27072,6 +28512,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -27122,6 +28563,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -27150,6 +28592,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -27193,6 +28636,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4385,
               "mandatory": false,
               "to": 4385
@@ -27220,6 +28664,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -27277,6 +28722,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -27305,6 +28751,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -27348,6 +28795,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4385,
               "mandatory": false,
               "to": 4385
@@ -27375,6 +28823,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -28031,6 +29480,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -28054,6 +29504,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -28075,6 +29526,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -28095,6 +29547,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -28115,6 +29568,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -28136,6 +29590,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -28152,6 +29607,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -28377,6 +29839,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -28400,6 +29863,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -28421,6 +29885,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -28441,6 +29906,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -28461,6 +29927,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -28482,6 +29949,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -28498,6 +29966,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -28527,6 +30002,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -28550,6 +30026,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -28571,6 +30048,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -28591,6 +30069,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -28611,6 +30090,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -28632,6 +30112,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -28648,6 +30129,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -28677,6 +30165,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -28700,6 +30189,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -28721,6 +30211,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -28741,6 +30232,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -28761,6 +30253,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -28782,6 +30275,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -28798,6 +30292,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
@@ -31053,6 +32554,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4383,
               "mandatory": true,
               "overrideDnd": true,
@@ -31076,6 +32578,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4384,
               "mandatory": false,
               "overrideDnd": true,
@@ -31097,6 +32600,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4388,
               "mandatory": false,
               "to": 4388
@@ -31117,6 +32621,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4392,
               "mandatory": false,
               "to": 4392
@@ -31137,6 +32642,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4393,
               "mandatory": false,
               "to": 4393
@@ -31158,6 +32664,7 @@
             },
             {
               "apply": true,
+              "filterLanguage": true,
               "from": 4394,
               "mandatory": false,
               "overrideDnd": true,
@@ -31174,6 +32681,13 @@
             {
               "apply": true,
               "from": 4396,
+              "mandatory": false,
+              "to": 4396
+            },
+            {
+              "apply": true,
+              "filterLanguage": true,
+              "from": 4397,
               "mandatory": false,
               "to": 4397
             }
