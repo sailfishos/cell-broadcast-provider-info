@@ -62,7 +62,12 @@ even when a device is in Silent mode.
 Catalog categories may add the following optional fields without changing the
 base schema: `title`, `alertLevel`, `userConfigurable`,
 `settingsVisible`, `display`, `attentionPolicy`, `sourceRef`,
-`vibrationPattern`, and `vibrationRepeat`. Ranges add `languageRole` and may
+`vibrationPattern`, and `vibrationRepeat`. Ranges add `languageRole` for
+regulatory overlays, and AOSP ranges may add `filterLanguage` when the
+network requests language filtering on that range. On a filtered range,
+Voicecall accepts an untagged message or one tagged with the phone language.
+An optional entry-level `secondLanguageCode` also requires the phone language
+to match that code, including for untagged messages. Ranges may
 override `vibrationPattern`; `overrideDnd` retains an explicit AOSP range
 requirement. Entries may use `defaultVibrationPattern` for a country or
 operator default, or `defaultVibrationProfile` plus

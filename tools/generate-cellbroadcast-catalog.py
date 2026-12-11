@@ -289,6 +289,9 @@ def read_config(path):
                     continue
             elif child.tag == "bool":
                 values["bools"][name] = (child.text or "").strip().lower() == "true"
+            elif child.tag == "string" and name == "emergency_alert_second_language_code":
+                # An explicit empty operator value clears the MCC default.
+                values["strings"][name] = "".join(child.itertext()).strip()
     return values
 
 
@@ -308,7 +311,7 @@ def read_strings(path):
         name = child.attrib.get("name")
         if name and child.tag == "string":
             text = "".join(child.itertext()).strip()
-            if text:
+            if text or name == "emergency_alert_second_language_code":
                 values["strings"][name] = text
     return values
 
@@ -373,6 +376,8 @@ def parse_range_item(item, category):
     }
     if attrs.get("override_dnd") == "true":
         result["overrideDnd"] = True
+    if attrs.get("filter_language") == "true":
+        result["filterLanguage"] = True
     vibration_pattern = parse_vibration_pattern(attrs.get("vibration", ""))
     if vibration_pattern:
         result["vibrationPattern"] = vibration_pattern
@@ -385,12 +390,14 @@ def normalize_ranges(ranges):
     ranges = sorted(ranges, key=lambda r: (
         r["from"], r["to"], r["mandatory"], r["apply"],
         r.get("overrideDnd", False),
+        r.get("filterLanguage", False),
         tuple(r.get("vibrationPattern", []))))
     merged = []
     for item in ranges:
         if (merged and item["mandatory"] == merged[-1]["mandatory"]
                 and item["apply"] == merged[-1]["apply"]
                 and item.get("overrideDnd") == merged[-1].get("overrideDnd")
+                and item.get("filterLanguage") == merged[-1].get("filterLanguage")
                 and item.get("vibrationPattern") == merged[-1].get("vibrationPattern")
                 and item["from"] <= merged[-1]["to"] + 1):
             merged[-1]["to"] = max(merged[-1]["to"], item["to"])
@@ -515,6 +522,10 @@ def build_entry(plmn, config, default_names, base_vibration_pattern):
         "alertSystem": alert_system_name(config),
         "categories": categories,
     }
+    second_language = config["strings"].get(
+        "emergency_alert_second_language_code", "")
+    if second_language:
+        entry["secondLanguageCode"] = second_language.lower()
     if attention_profile:
         entry["defaultAttentionProfile"] = attention_profile
     vibration_pattern = config["integer_arrays"].get("default_vibration_pattern", [])
